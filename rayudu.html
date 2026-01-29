@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Replicode</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+    background:#0f172a;
+    color:white;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:15px;
+}
+
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+/* HERO SECTION */
+.hero{
+    text-align:center;
+    padding:70px 20px 50px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:25px;
+}
+
+/* BUTTONS */
+.hero-buttons a{
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.hero-buttons button{
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+/* GitHub Button */
+.github-btn{
+    background:#111827;
+    color:white;
+}
+
+.github-btn:hover{
+    background:black;
+}
+
+/* Learn More Button */
+.learn-btn{
+    background:#3b82f6;
+    color:white;
+}
+
+.learn-btn:hover{
+    background:#2563eb;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 6px 12px rgba(0,0,0,0.1);
+}
+
+.card span{
+    font-size:40px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    font-size:14px;
+    color:#555;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#e5e7eb;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Replicode</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Build. Learn. Replicate</h1>
+    <p>Practice coding by building real projects</p>
+
+    <div class="hero-buttons">
+        <a href="https://github.com/vaddemallikarjuna24/Binary-Brains.git" target="_blank">
+            <button class="github-btn">View on GitHub</button>
+        </a>
+
+        <a href="#learn">
+            <button class="learn-btn">Learn More</button>
+        </a>
+    </div>
+</div>
+
+<!-- CARDS -->
+<div class="cards" id="learn">
+    <div class="card">
+        <span>💡</span>
+        <h3>Learn by Coding</h3>
+        <p>Improve your coding skills through hands-on practice and small projects.</p>
+    </div>
+
+    <div class="card">
+        <span>🖥️</span>
+        <h3>Project Examples</h3>
+        <p>Study real-world projects and understand how things work.</p>
+    </div>
+
+    <div class="card">
+        <span>⚙️</span>
+        <h3>Easy to Replicate</h3>
+        <p>Simple steps and clean structure make projects easy to follow.</p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Replicode | Home • Features • Contact
+</footer>
+
+</body>
+</html>
